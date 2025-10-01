@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transitions</title>
+</head>
+<style>
+
+    *
+    {
+        background-color: beige;
+    }
+
+    .ball
+    {
+        height: 50px;
+        width: 50px;
+        border: none;
+        border-radius: 20%;
+        background-color: rgb(95, 54, 4);
+        position: relative;
+        margin: 100px 0px 0px 600px;
+
+  
+    }
+
+    .ball:hover
+    {
+        animation: rotate 3s infinite ease-in-out ;
+    }
+
+
+    .ball2
+    {
+        height: 50px;
+        width: 50px;
+        border: none;
+        border-radius: 50%;
+        background-color: rgb(95, 54, 4);
+        position: relative;
+        margin: 50px 0px 0px 700px;
+        animation: jump 3s infinite ease-in-out;
+    }
+
+  
+
+    .line
+    {
+        
+        background-color: black;
+        height: 3px;
+        width: 0;
+        transition: width 1s;
+        border: 0;
+        border-radius: 1px;
+    }
+    
+
+    .top
+    {
+        color: rgb(255, 217, 0);
+        transition: 1s ease ;
+    }
+
+    .top:hover + .line
+    {
+        width: 350px;
+    }
+
+
+    .fan
+    {
+        height: 150px;
+        width: 12px;
+        border-radius: 5px;
+        background-color: rgb(112, 68, 10);
+        margin-top: 50px;
+        margin-left: 600px;
+        animation: spin 2s linear infinite ; 
+    
+    }
+
+
+    .fan2
+    {
+        height: 12px;
+        width: 150px;
+        border-radius: 5px;
+        background-color: rgb(112, 68, 10);  
+        margin-top: -80px;
+        margin-left: 530px;
+        animation: spin 2s linear infinite ; 
+        
+    }
+    
+
+
+    @keyframes spin
+    {
+       from
+        {
+            transform: rotate(0deg);
+        }
+        to
+        {
+            transform: rotate(360deg);
+        }
+    }
+
+
+@keyframes rotate
+{
+    0% ,100% {
+        transform:rotate(720deg)
+    }
+
+    50% {
+        transform:rotate(180deg)
+    }
+}
+
+
+
+@keyframes jump {
+0% , 100%
+{
+    top: 0;
+}
+50%
+{
+    top: -250px;
+}
+}
+
+</style>
+<body>
+    <H1 class="top"><b>Move your curser here !</b></H1>
+    
+
+    <div class="line">
+    </div>
+
+<div class="ball">
+</div>
+
+<div class="ball2">
+</div>
+
+<div class="fan">
+</div>
+
+<div class="fan2">
+</div>
+
+</body>
+</html>
